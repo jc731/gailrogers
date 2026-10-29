@@ -15,8 +15,7 @@ sections:
       Suite 400<br />
       Champaign, Illinois 61820</p>
       <h3>Contact Information</h3>
-      <p><strong>Phone:</strong> <a href="tel:217-531-1124">217-531-1124</a><br />
-      <strong>Call For Consultation:</strong> <a href="tel:217-318-0677">217-318-0677</a></p>
+      <p><strong>Phone:</strong> <a href="tel:217-531-1124">217-531-1124</a></p>
       <h3>Service Area</h3>
       <p>Rogers Law Office LLC is located in Champaign, IL and serves clients in and around Champaign, Mahomet, Pesotum, Urbana, Homer, Fisher, Savoy, Tolono, Ogden, Philo, Saint Joseph, Bondville, Thomasboro and Champaign County.</p>
       <h3>Directions</h3>
@@ -31,8 +30,8 @@ sections:
     heading: Schedule a consultation
     text: Contact us to arrange a meeting at our office.
     primaryCTA:
-      text: Call 217-318-0677
-      link: tel:217-318-0677
+      text: Call 217-531-1124
+      link: tel:217-531-1124
 ---
 
 

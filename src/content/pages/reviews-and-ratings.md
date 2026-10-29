@@ -49,8 +49,8 @@ sections:
     heading: Ready to experience our service?
     text: Contact us for a confidential consultation.
     primaryCTA:
-      text: Call 217-318-0677
-      link: tel:217-318-0677
+      text: Call 217-531-1124
+      link: tel:217-531-1124
 ---
 
 

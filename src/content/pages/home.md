@@ -9,7 +9,7 @@ sections:
     subheading: Serving the Champaign area
     backgroundImage: /images/home-banner-slide-1.webp
     ctaText: Call For Consultation
-    ctaLink: tel:217-318-0677
+    ctaLink: tel:217-531-1124
   - type: iconBanner
     items:
       - icon: mdi:family
@@ -29,7 +29,7 @@ sections:
       <h3>Dedicated to your success</h3>
       <p>My practice focuses exclusively on family law. That concentration means every client benefits from deep experience in Illinois family court, not a generalist who handles family matters on the side. I understand these cases touch the most important parts of your life: your children, your home, your financial future.</p>
       <h3>What to expect when you hire me</h3>
-      <p>From your first call through resolution, you'll have direct access to me throughout your case. I take the time to understand your situation, set realistic expectations, and give you a clear picture of your options. Call <a href="tel:217-318-0677">217-318-0677</a> or use the contact form to get started.</p>
+      <p>From your first call through resolution, you'll have direct access to me throughout your case. I take the time to understand your situation, set realistic expectations, and give you a clear picture of your options. Call <a href="tel:217-531-1124">217-531-1124</a> or use the contact form to get started.</p>
   - type: cardGrid
     title: Practice Areas
     columns: 2
@@ -44,8 +44,8 @@ sections:
     heading: Contact a compassionate Illinois attorney to protect your rights
     text: Rogers Law Office LLC, in Champaign, Illinois, handles family law matters.
     primaryCTA:
-      text: Call 217-318-0677
-      link: tel:217-318-0677
+      text: Call 217-531-1124
+      link: tel:217-531-1124
     secondaryCTA:
       text: Contact Us Online
       link: /contact
@@ -73,7 +73,7 @@ sections:
       - question: How long have you been practicing law?
         answer: I have been practicing family law since 1996, more than 30 years in total. I practiced in the Springfield area from 1996 to 2006 and have been serving Champaign and nearby counties since 2006.
       - question: Do you offer consultations?
-        answer: Yes, I offer consultations to discuss your legal matter and how I can help. Please call 217-318-0677 to schedule a consultation.
+        answer: Yes, I offer consultations to discuss your legal matter and how I can help. Please call 217-531-1124 to schedule a consultation.
       - question: What areas do you serve?
         answer: I serve clients throughout central Illinois, including Champaign and surrounding counties.
 ---
