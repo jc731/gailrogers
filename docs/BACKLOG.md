@@ -31,6 +31,11 @@ Native `<img>` tags are used throughout — no automatic optimization, lazy load
 ### Create /og-image.jpg for Open Graph
 `src/components/Head.astro` references `/og-image.jpg` as the default OG image. This file does not yet exist. Create a 1200×630 branded image and place it in `public/og-image.jpg`.
 
+### Logo fonts: Google Fonts used only by the logo (theoretical, not acted on)
+`src/components/Head.astro` loads Cinzel (400/600/700) and Libre Baskerville (400/700) from Google Fonts, but only `src/components/Logo.astro` uses them: Cinzel 600 for "ROGERS" and Libre Baskerville 400 for the tagline. All other text is the system sans stack. Browsers download only the weights actually used, and the stylesheet loads non-blocking, so the cost today is one third-party connection plus two font files. Lighthouse Performance is 97–100 (`docs/BASELINE.md`).
+**Options if promoted:** trim the URL to `Cinzel:wght@600&family=Libre+Baskerville` (all three `<link>`s); self-host subset woff2 files for the logo glyphs; or render the wordmark as SVG and drop the font requests entirely.
+**Trigger:** a Lighthouse run that flags these fonts (render-blocking, font-display, third-party), mobile LCP or Performance dropping below the baseline because of them, or a request to stop calling Google from the site. Separately, using the serif in headings is a design decision for the client, not a performance fix.
+
 ### is:inline scripts — convert to is:module
 Two components use `<script is:inline>` which bypasses Astro's module bundling and tree-shaking:
 
